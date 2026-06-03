@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.cdnfonts.com/css/black-hoops" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/neon-club-music" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css">
+
+    <script
+    src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+    <title>Juan Jose Martinez Hernandez</title>
+
+<style>
+
+:root{
+    --color-de-fondo:goldenrod;
+    --color-de-letras:#09317b;
+    --color-de-barra:#2d81e1;
+    --color-extra:#0A0A0A;
+}
+
+body{
+    background-color:#000000;
+    background-color:gray;
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+/* FONDO */
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+
+    background-image:url('.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    opacity:0.25;
+}
+
+/* TITULOS */
+
+h1{
+    font-family:'NEON CLUB MUSIC', sans-serif;
+    color:var(--color-extra);
+    text-align:center;
+    margin-top:30px;
+}
+
+h2{
+    text-align:center;
+    color:#000000;
+}
+
+/* TABLA */
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:goldenrod;
+}
+
+th{
+    background:#000000;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+
+td{
+    padding:10px;
+    text-align:left;
+    border-bottom:1px solid var(--color-de-barra);
+}
+
+tr:nth-child(even){
+    background:#f9d002cb;
+}
+
+tr:hover{
+    background:#f9d002cb;
+    transition:0.3s;
+}
+
+/* NAVBAR */
+
+.navbar{
+    margin-bottom:0;
+    border-radius:0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-light" style="background-color: #000000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" style="color: #f9d002cb; font-family: 'Black Hoops', sans-serif;">Juan Jose Martinez Hernandez</a>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 1
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="mostrar.html">Mostrar.html</a><br>
+                            <a class="dropdown-item" href="meterdatos.html">Meterdatos.html</a><br>
+                            <a class="dropdown-item" href="procesarformulario.html">Procesarformulario.html</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 2
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="relaciones01.html">Personajes</a><br>
+                            <a class="dropdown-item" href="relaciones02.html">Cine</a><br>
+                            <a class="dropdown-item" href="capturadatosrelacionados.html">Capturardatosrelacionales</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 3
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="pokedex.html">Pokedex</a><br>
+                            <a class="dropdown-item" href="peliculas.html">Peliculas</a><br>
+                            <a class="dropdown-item" href="carros.html">Wiki de Porsche</a><br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<h1>
+Peliculas de Marvel
+</h1>
+
+<h2>
+Peliculas
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Titulo</th>
+<th>Años</th>
+<th>Director</th>
+<th>Actores</th>
+<th>Personajes</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tabla-peliculas">
+
+</tbody>
+
+</table>
+
+<script>
+
+/* JSON */
+
+const peliculas = [
+
+{
+    PeliculaID:1,
+    Titulo:"Iron Man",
+    AnioLanzamiento:"2008",
+    Director:"Jon Favreau",
+    Actores:"Robert Downey Jr, Gwyneth Paltrow",
+    Personajes:"Iron Man, Pepper Potts"
+},
+
+{
+    PeliculaID:2,
+    Titulo:"The Avengers",
+    AnioLanzamiento:"2012",
+    Director:"Joss Whedon",
+    Actores:"Robert Downey Jr, Chris Evans",
+    Personajes:"Iron Man, Captain America"
+},
+
+{
+    PeliculaID:3,
+    Titulo:"Thor Ragnarok",
+    AnioLanzamiento:"2017",
+    Director:"Taika Waititi",
+    Actores:"Chris Hemsworth, Tom Hiddleston",
+    Personajes:"Thor, Loki"
+},
+
+{
+    PeliculaID:4,
+    Titulo:"Black Panther",
+    AnioLanzamiento:"2018",
+    Director:"Ryan Coogler",
+    Actores:"Chadwick Boseman, Letitia Wright",
+    Personajes:"Black Panther, Shuri"
+},
+
+{
+    PeliculaID:5,
+    Titulo:"Doctor Strange",
+    AnioLanzamiento:"2016",
+    Director:"Scott Derrickson",
+    Actores:"Benedict Cumberbatch, Rachel McAdams",
+    Personajes:"Doctor Strange, Christine Palmer"
+},
+
+{
+    PeliculaID:6,
+    Titulo:"Spider Man Homecoming",
+    AnioLanzamiento:"2017",
+    Director:"Jon Watts",
+    Actores:"Tom Holland, Zendaya",
+    Personajes:"Spider Man, MJ"
+},
+
+{
+    PeliculaID:7,
+    Titulo:"Guardians of the Galaxy",
+    AnioLanzamiento:"2014",
+    Director:"James Gunn",
+    Actores:"Chris Pratt, Zoe Saldana",
+    Personajes:"Star Lord, Gamora"
+},
+
+{
+    PeliculaID:8,
+    Titulo:"Captain Marvel",
+    AnioLanzamiento:"2019",
+    Director:"Anna Boden",
+    Actores:"Brie Larson, Samuel L Jackson",
+    Personajes:"Captain Marvel, Nick Fury"
+},
+
+{
+    PeliculaID:9,
+    Titulo:"Ant Man",
+    AnioLanzamiento:"2015",
+    Director:"Peyton Reed",
+    Actores:"Paul Rudd, Evangeline Lilly",
+    Personajes:"Ant Man, Wasp"
+},
+
+{
+    PeliculaID:10,
+    Titulo:"Avengers Endgame",
+    AnioLanzamiento:"2019",
+    Director:"Russo Brothers",
+    Actores:"Robert Downey Jr, Chris Hemsworth",
+    Personajes:"Iron Man, Thor"
+}
+
+];
+
+/* MOSTRAR TABLA */
+
+const tabla =
+document.getElementById("tabla-peliculas");
+
+peliculas.forEach(pelicula => {
+
+tabla.innerHTML += `
+
+<tr>
+
+<td>${pelicula.PeliculaID}</td>
+
+<td>${pelicula.Titulo}</td>
+
+<td>${pelicula.AnioLanzamiento}</td>
+
+<td>${pelicula.Director}</td>
+
+<td>${pelicula.Actores}</td>
+
+<td>${pelicula.Personajes}</td>
+
+</tr>
+
+`;
+
+});
+
+</script>
+
+</body>
+</html>

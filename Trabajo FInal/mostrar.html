@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Juan Jose Martinez Hernandez</title>
+
+    <link href="https://fonts.cdnfonts.com/css/black-hoops" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/neon-club-music" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css">
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+    <style>
+
+        :root {
+            --color-de-fondo: #fff7d6;
+            --color-de-letras: #333333;
+            --color-de-barra: #e74c3c;
+            --color-de-botones: #f1c40f;
+            --color-extra: #f9e79f;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('imagen.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            min-height: 100vh;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            color: #dcdcdc;
+            margin-bottom: 30px;
+        }
+
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 95%;
+            background-color: var(--color-de-fondo);
+            color: var(--color-de-letras);
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.8);
+            border: 2px solid var(--color-de-barra);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: var(--color-de-barra);
+            color: white;
+            padding: 12px;
+            border: 1px solid var(--color-de-botones);
+            text-transform: uppercase;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid var(--color-de-botones);
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(247, 220, 111, 0.5);
+        }
+
+        tr:hover {
+            background-color: var(--color-extra);
+            color: #000000;
+            transition: 0.3s;
+        }
+
+        img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light" style="background-color: #000000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" style="color: #f9d002cb; font-family: 'Black Hoops', sans-serif;">Juan Jose Martinez Hernandez</a>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 1
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="mostrar.html">Mostrar.html</a><br>
+                            <a class="dropdown-item" href="meterdatos.html">Meterdatos.html</a><br>
+                            <a class="dropdown-item" href="procesarformulario.html">Procesarformulario.html</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 2
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="relaciones01.html">Personajes</a><br>
+                            <a class="dropdown-item" href="relaciones02.html">Cine</a><br>
+                            <a class="dropdown-item" href="capturadatosrelacionados.html">Capturardatosrelacionales</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 3
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="pokedex.html">Pokedex</a><br>
+                            <a class="dropdown-item" href="peliculas.html">Peliculas</a><br>
+                            <a class="dropdown-item" href="carros.html">Wiki de Porsche</a><br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<div class="overlay">
+
+    <h1>Aquí voy a mostrar mi tabla</h1>
+
+    <h3>Juan Jose Martinez Hernandez</h3>
+
+    <table id="tablaPersonajes">
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Personaje</th>
+                <th>Altura</th>
+                <th>Peso</th>
+                <th>Poderes</th>
+                <th>Sexo</th>
+                <th>Debilidad</th>
+                <th>Creación</th>
+                <th>Biografía</th>
+                <th>Imagen</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script>
+
+const personajes = [
+
+    {
+        "id": 1,
+        "nombre": "Tony Stark",
+        "personaje": "Iron Man",
+        "altura": "1.85",
+        "peso": "85 kg",
+        "poderes": "Armadura tecnológica",
+        "sexo": "Masculino",
+        "debilidad": "Ego",
+        "creacion": "1963",
+        "biografia": "Genio multimillonario y héroe de Marvel.",
+        "imagen": "imagenes/ironman.jpg"
+    },
+
+    {
+        "id": 2,
+        "nombre": "Bruce Wayne",
+        "personaje": "Batman",
+        "altura": "1.88",
+        "peso": "95 kg",
+        "poderes": "Inteligencia y dinero",
+        "sexo": "Masculino",
+        "debilidad": "Humano",
+        "creacion": "1939",
+        "biografia": "Vigilante de Gotham.",
+        "imagen": "imagenes/batman.jpg"
+    },
+
+    {
+        "id": 3,
+        "nombre": "Peter Parker",
+        "personaje": "Spider-Man",
+        "altura": "1.78",
+        "peso": "76 kg",
+        "poderes": "Trepar paredes y sentido arácnido",
+        "sexo": "Masculino",
+        "debilidad": "Emocional",
+        "creacion": "1962",
+        "biografia": "Joven héroe de Nueva York.",
+        "imagen": "imagenes/spiderman.jpg"
+    },
+
+    {
+        "id": 4,
+        "nombre": "Clark Kent",
+        "personaje": "Superman",
+        "altura": "1.91",
+        "peso": "107 kg",
+        "poderes": "Fuerza y vuelo",
+        "sexo": "Masculino",
+        "debilidad": "Kryptonita",
+        "creacion": "1938",
+        "biografia": "Último hijo de Krypton.",
+        "imagen": "imagenes/superman.jpg"
+    },
+
+    {
+        "id": 5,
+        "nombre": "Steve Rogers",
+        "personaje": "Capitán América",
+        "altura": "1.88",
+        "peso": "108 kg",
+        "poderes": "Súper soldado",
+        "sexo": "Masculino",
+        "debilidad": "Lealtad extrema",
+        "creacion": "1941",
+        "biografia": "Símbolo de justicia y patriotismo.",
+        "imagen": "imagenes/capitanamerica.jpg"
+    },
+
+    {
+        "id": 6,
+        "nombre": "Thor Odinson",
+        "personaje": "Thor",
+        "altura": "1.98",
+        "peso": "120 kg",
+        "poderes": "Control del trueno",
+        "sexo": "Masculino",
+        "debilidad": "Orgullo",
+        "creacion": "1962",
+        "biografia": "Dios del trueno de Asgard.",
+        "imagen": "imagenes/thor.jpg"
+    },
+
+    {
+        "id": 7,
+        "nombre": "Natasha Romanoff",
+        "personaje": "Black Widow",
+        "altura": "1.70",
+        "peso": "59 kg",
+        "poderes": "Espionaje y combate",
+        "sexo": "Femenino",
+        "debilidad": "Pasado oscuro",
+        "creacion": "1964",
+        "biografia": "Espía experta de SHIELD.",
+        "imagen": "imagenes/blackwidow.jpg"
+    },
+
+    {
+        "id": 8,
+        "nombre": "Barry Allen",
+        "personaje": "Flash",
+        "altura": "1.80",
+        "peso": "81 kg",
+        "poderes": "Super velocidad",
+        "sexo": "Masculino",
+        "debilidad": "Fuerza de velocidad",
+        "creacion": "1956",
+        "biografia": "El hombre más rápido del mundo.",
+        "imagen": "imagenes/flash.jpg"
+    },
+
+    {
+        "id": 9,
+        "nombre": "Arthur Curry",
+        "personaje": "Aquaman",
+        "altura": "1.85",
+        "peso": "100 kg",
+        "poderes": "Control marino",
+        "sexo": "Masculino",
+        "debilidad": "Deshidratación",
+        "creacion": "1941",
+        "biografia": "Rey de Atlantis.",
+        "imagen": "imagenes/aquaman.jpg"
+    },
+
+    {
+        "id": 10,
+        "nombre": "Diana Prince",
+        "personaje": "Wonder Woman",
+        "altura": "1.83",
+        "peso": "74 kg",
+        "poderes": "Fuerza divina",
+        "sexo": "Femenino",
+        "debilidad": "Compasión",
+        "creacion": "1941",
+        "biografia": "Guerrera amazona y heroína.",
+        "imagen": "imagenes/wonderwoman.jpg"
+    }
+
+];
+
+const tabla = document.querySelector("#tablaPersonajes tbody");
+
+personajes.forEach(personaje => {
+
+    tabla.innerHTML += `
+
+    <tr>
+
+        <td>${personaje.id}</td>
+        <td>${personaje.nombre}</td>
+        <td>${personaje.personaje}</td>
+        <td>${personaje.altura}</td>
+        <td>${personaje.peso}</td>
+        <td>${personaje.poderes}</td>
+        <td>${personaje.sexo}</td>
+        <td>${personaje.debilidad}</td>
+        <td>${personaje.creacion}</td>
+        <td>${personaje.biografia}</td>
+
+        <td>
+            <img src="${personaje.imagen}">
+        </td>
+
+    </tr>
+
+    `;
+
+});
+
+</script>
+
+</body>
+</html>

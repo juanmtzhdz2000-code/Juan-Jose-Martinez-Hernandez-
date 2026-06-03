@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juan Jose Martinez Hernandez</title>
+  <link rel="stylesheet" href="estiloscar.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+      <link href="https://fonts.cdnfonts.com/css/black-hoops" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/neon-club-music" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+</head>
+<body>
+  <nav class="navbar-menu navbar-light" style="background-color: #000000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" style="color: #f9d002cb; font-family: 'Black Hoops', sans-serif;">Juan Jose Martinez Hernandez</a>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 1
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="mostrar.html">Mostrar.html</a><br>
+                            <a class="dropdown-item" href="meterdatos.html">Meterdatos.html</a><br>
+                            <a class="dropdown-item" href="procesarformulario.html">Procesarformulario.html</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 2
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="relaciones01.html">Personajes</a><br>
+                            <a class="dropdown-item" href="relaciones02.html">Cine</a><br>
+                            <a class="dropdown-item" href="capturadatosrelacionados.html">Capturardatosrelacionales</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 3
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="pokedex.html">Pokedex</a><br>
+                            <a class="dropdown-item" href="peliculas.html">Peliculas</a><br>
+                            <a class="dropdown-item" href="carros.html">Wiki de Porsche</a><br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <span class="logo-p">P</span>ORSCHE<span class="logo-wiki">WIKI</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#modelos">Modelos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#motorsport">Motorsport</a></li>
+      <li><a href="#codigos">Códigos</a></li>
+    </ul>
+    <div class="nav-crest">&#9670;</div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">— Enciclopedia Oficial —</p>
+      <h1 class="hero-title">PORSCHE</h1>
+      <p class="hero-subtitle">Ingeniería sin concesiones. Velocidad como filosofía.</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">1948</span><span class="stat-label">Fundación</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">19+</span><span class="stat-label">Victorias Le Mans</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">340+</span><span class="stat-label">km/h Tope</span></div>
+      </div>
+    </div>
+    <div class="hero-stripe"></div>
+  </header>
+
+  <!-- SECCIÓN: MODELOS -->
+  <section id="modelos" class="section">
+    <div class="section-header">
+      <span class="section-number">01</span>
+      <h2>Catálogo de Modelos</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="models-grid">
+
+      <div class="model-card">
+        <div class="model-badge">ICONO</div>
+        <div class="model-img-wrap">
+          <img src="data:image/jpeg;base64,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" alt="Porsche 911"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche 911</h3>
+          <p class="model-year">1963 — Presente</p>
+          <p class="model-desc">El auto deportivo más icónico del mundo. Motor trasero boxer, diseño eterno. El 911 define el ADN de Porsche.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 3.4 s</span>
+            <span><b>CV</b> 385–650</span>
+            <span><b>Tope</b> 330 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-badge">PISTA</div>
+        <div class="model-img-wrap">
+          <img src="https://i.ytimg.com/vi/5sJPvzfz9sQ/maxresdefault.jpg" alt="Porsche 918"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche 918 Spyder</h3>
+          <p class="model-year">2013 — 2015</p>
+          <p class="model-desc">Hipercarro híbrido con 887 CV. Batió el récord de Nürburgring en 6:57. Solo 918 unidades en el mundo.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 2.6 s</span>
+            <span><b>CV</b> 887</span>
+            <span><b>Tope</b> 345 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-badge">CLÁSICO</div>
+        <div class="model-img-wrap">
+          <img src="https://images-porsche.imgix.net/-/media/8A4798B8FEC147CF9AE1EFE19A588060_8058401B5C5948A2ACBDD60DA0DAFE7E_020_info-slider_914_18_1974-76_desktop?w=1299&q=85&auto=format" alt="Porsche 914"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche 914</h3>
+          <p class="model-year">1969 — 1976</p>
+          <p class="model-desc">Motor central, targa retirable. Colaboración Porsche-VW. Un deportivo accesible y ágil de los 70s.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 8.7 s</span>
+            <span><b>CV</b> 80–110</span>
+            <span><b>Tope</b> 185 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-badge">SUV</div>
+        <div class="model-img-wrap">
+          <img src="https://a.storyblok.com/f/322327/2586x1449/d7faab91f0/cayenne.jpg/m/865x486/smart/filters:format(webp)?dpl=dpl_FFCXzWQk3dMf7U5zNBWvpbzr2JKF" alt="Porsche Cayenne"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche Cayenne</h3>
+          <p class="model-year">2002 — Presente</p>
+          <p class="model-desc">El SUV que salvó financieramente a Porsche. Potencia brutal con practicidad de SUV de lujo.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 3.3 s</span>
+            <span><b>CV</b> 340–680</span>
+            <span><b>Tope</b> 300 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-badge">ELÉCTRICO</div>
+        <div class="model-img-wrap">
+          <img src="https://i.redd.it/purple-taycan-v0-qkv46u3q2khd1.jpg?width=5670&format=pjpg&auto=webp&s=c76637bb988c6e95284f351ec9293a07808bf4d4" alt="Porsche Taycan"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche Taycan</h3>
+          <p class="model-year">2019 — Presente</p>
+          <p class="model-desc">El futuro eléctrico de Porsche. 800 V de arquitectura, 0-100 en 2.8 s. El deportivo eléctrico de referencia mundial.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 2.8 s</span>
+            <span><b>CV</b> 476–761</span>
+            <span><b>Tope</b> 260 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-badge">ROADSTER</div>
+        <div class="model-img-wrap">
+          <img src="data:image/jpeg;base64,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" alt="Porsche Boxster"/>
+          <div class="model-overlay"></div>
+        </div>
+        <div class="model-info">
+          <h3>Porsche Boxster</h3>
+          <p class="model-year">1996 — Presente</p>
+          <p class="model-desc">Roadster descapotable con motor central. Manejo puro, sonido boxer inconfundible. Equilibrio perfecto.</p>
+          <div class="model-specs">
+            <span><b>0–100</b> 4.0 s</span>
+            <span><b>CV</b> 255–420</span>
+            <span><b>Tope</b> 285 km/h</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN: GALERÍA -->
+  <section id="galeria" class="section section-dark">
+    <div class="section-header">
+      <span class="section-number">02</span>
+      <h2>Galería</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item gi-large">
+        <img src="https://a.storyblok.com/f/322327/1700x1300/4696d6ccc2/cz25w12ox0004-911-carrera-gts-rear.jpg/m/990x673/smart/filters:format(webp)?dpl=dpl_FFCXzWQk3dMf7U5zNBWvpbzr2JKF" alt="911"/>
+        <div class="gallery-caption">911 — Carrera S</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://hips.hearstapps.com/es.h-cdn.co/cades/contenidos/5987/porsche-918-spyder-martini-01.jpg?crop=0.888888888888889xw:1xh;center,top&resize=1200:*" alt="918"/>
+        <div class="gallery-caption">918 Spyder</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://a.storyblok.com/f/322327/1700x1300/a94bdd6a4c/ta24q3eix0002-taycan-turbo-s-front.jpg/m/990x673/smart/filters:format(webp)?dpl=dpl_4zLeT35suAFVBsHiujymMkvT2NuM" alt="Taycan"/>
+        <div class="gallery-caption">Taycan Turbo S</div>
+      </div>
+      <div class="gallery-item gi-wide">
+        <img src="https://cdn.motor1.com/images/mgl/VAkrB/s1/porsche-cayenne-turbo-gt-2021.webp" alt="Cayenne"/>
+        <div class="gallery-caption">Cayenne Turbo GT</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images-porsche.imgix.net/-/media/447341F3245648D3A646A7B817B4B7A6_AE27D8272A744923A1C8D2816D5277C0_020-info-slider-2-1-987-boxster-2005-2008?w=1299&q=85&auto=format" alt="Boxster"/>
+        <div class="gallery-caption">Boxster 987</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: MOTORSPORT -->
+  <section id="motorsport" class="section">
+    <div class="section-header">
+      <span class="section-number">03</span>
+      <h2>Motorsport</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="moto-intro">
+      <p>Porsche es el fabricante con <strong>más victorias en Le Mans</strong> de la historia. La competición es el laboratorio donde nace la tecnología de serie.</p>
+    </div>
+    <div class="moto-grid">
+
+      <div class="moto-card">
+        <div class="moto-year">1970</div>
+        <div class="moto-content">
+          <h3>Porsche 917</h3>
+          <p>Primera victoria de Porsche en las 24 Horas de Le Mans con el 917 K. Considerado uno de los autos de carreras más importantes de la historia.</p>
+          <div class="moto-tag">Le Mans</div>
+        </div>
+      </div>
+
+      <div class="moto-card">
+        <div class="moto-year">1984</div>
+        <div class="moto-content">
+          <h3>Porsche 956 / 962</h3>
+          <p>Dominio total en Le Mans con 7 victorias consecutivas (1981-1987). El 956 fue el primer auto en romper los 230 km/h en Mulsanne Straight.</p>
+          <div class="moto-tag">Grupo C</div>
+        </div>
+      </div>
+
+      <div class="moto-card">
+        <div class="moto-year">1998</div>
+        <div class="moto-content">
+          <h3>Regreso con el GT1</h3>
+          <p>El Porsche 911 GT1 '98 ganó Le Mans al mando de McNish, Aiello y Ortelli. Una victoria épica con un auto derivado de calle.</p>
+          <div class="moto-tag">GT1</div>
+        </div>
+      </div>
+
+      <div class="moto-card">
+        <div class="moto-year">2015</div>
+        <div class="moto-content">
+          <h3>Porsche 919 Hybrid</h3>
+          <p>Regreso a LMP1 con tecnología híbrida revolucionaria. Tres victorias consecutivas en Le Mans (2015-2017). La culminación del programa más avanzado de la historia.</p>
+          <div class="moto-tag">LMP1</div>
+        </div>
+      </div>
+
+      <div class="moto-card">
+        <div class="moto-year">2023</div>
+        <div class="moto-content">
+          <h3>Porsche 963 — LMDh</h3>
+          <p>La nueva era de Porsche en el WEC y IMSA con el 963 LMDh. Tecnología híbrida de vanguardia con miras a las 24h de Le Mans 2024.</p>
+          <div class="moto-tag">LMDh</div>
+        </div>
+      </div>
+
+      <div class="moto-card moto-highlight">
+        <div class="moto-year">TOTAL</div>
+        <div class="moto-content">
+          <h3>Palmarés Histórico</h3>
+          <p>Más de <strong>30,000 victorias</strong> en competición. <strong>19 triunfos</strong> en Le Mans. <strong>3 campeonatos</strong> del mundo de constructores en F1 como proveedor de motores.</p>
+          <div class="moto-tag moto-tag-gold">Leyenda</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN: CÓDIGOS -->
+  <section id="codigos" class="section section-dark">
+    <div class="section-header">
+      <span class="section-number">04</span>
+      <h2>Códigos &amp; Nomenclatura</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="codigos-intro">Porsche utiliza un sistema preciso de códigos internos para identificar sus modelos. Aquí el desglose completo.</p>
+
+    <div class="codigos-grid">
+
+      <div class="codigo-block">
+        <h3 class="codigo-title">Familia 9XX — 911 &amp; Derivados</h3>
+        <table class="codigo-table">
+          <thead><tr><th>Código</th><th>Modelo</th><th>Período</th></tr></thead>
+          <tbody>
+            <tr><td>901</td><td>911 original (primer código interno)</td><td>1963</td></tr>
+            <tr><td>911</td><td>Porsche 911 (todas las generaciones)</td><td>1964–Hoy</td></tr>
+            <tr><td>930</td><td>911 Turbo primera generación</td><td>1975–1989</td></tr>
+            <tr><td>964</td><td>911 (3ª gen, carrocería nueva)</td><td>1989–1994</td></tr>
+            <tr><td>993</td><td>911 (último 911 con motor enfriado por aire)</td><td>1994–1998</td></tr>
+            <tr><td>996</td><td>911 (primer motor refrigerado por agua)</td><td>1997–2006</td></tr>
+            <tr><td>997</td><td>911 (regreso al diseño clásico)</td><td>2004–2012</td></tr>
+            <tr><td>991</td><td>911 (7ª generación)</td><td>2011–2019</td></tr>
+            <tr><td>992</td><td>911 (generación actual)</td><td>2018–Hoy</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="codigo-block">
+        <h3 class="codigo-title">Familia 9X1 — Boxster / Cayman</h3>
+        <table class="codigo-table">
+          <thead><tr><th>Código</th><th>Modelo</th><th>Período</th></tr></thead>
+          <tbody>
+            <tr><td>986</td><td>Boxster 1ª generación</td><td>1996–2004</td></tr>
+            <tr><td>987</td><td>Boxster / Cayman 2ª gen</td><td>2004–2012</td></tr>
+            <tr><td>981</td><td>Boxster / Cayman 3ª gen</td><td>2012–2016</td></tr>
+            <tr><td>982</td><td>718 Boxster / Cayman actual</td><td>2016–Hoy</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="codigo-block">
+        <h3 class="codigo-title">SUV — Cayenne / Macan</h3>
+        <table class="codigo-table">
+          <thead><tr><th>Código</th><th>Modelo</th><th>Período</th></tr></thead>
+          <tbody>
+            <tr><td>955</td><td>Cayenne 1ª generación</td><td>2002–2010</td></tr>
+            <tr><td>957</td><td>Cayenne facelift</td><td>2007–2010</td></tr>
+            <tr><td>958</td><td>Cayenne 2ª generación</td><td>2010–2018</td></tr>
+            <tr><td>9YA</td><td>Cayenne 3ª generación</td><td>2018–Hoy</td></tr>
+            <tr><td>95B</td>  <td>Macan (plataforma MQB)</td><td>2014–2023</td></tr>
+            <tr><td>J1</td><td>Macan eléctrico (PPE)</td><td>2024–Hoy</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="codigo-block">
+        <h3 class="codigo-title">Eléctricos &amp; Híbridos / Panamera</h3>
+        <table class="codigo-table">
+          <thead><tr><th>Código</th><th>Modelo</th><th>Período</th></tr></thead>
+          <tbody>
+            <tr><td>970</td><td>Panamera 1ª generación</td><td>2009–2016</td></tr>
+            <tr><td>971</td><td>Panamera 2ª generación</td><td>2016–Hoy</td></tr>
+            <tr><td>J1 (EV)</td><td>Taycan (plataforma J1)</td><td>2019–Hoy</td></tr>
+            <tr><td>918</td><td>918 Spyder (hipercarro híbrido)</td><td>2013–2015</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="codigo-block codigo-block-full">
+        <h3 class="codigo-title">Sufijos de Variantes — 911 &amp; 718</h3>
+        <div class="sufijos-grid">
+          <div class="sufijo"><span class="sufijo-code">S</span><span class="sufijo-desc">Sport — Mayor potencia que versión base</span></div>
+          <div class="sufijo"><span class="sufijo-code">4</span><span class="sufijo-desc">Tracción total (All Wheel Drive)</span></div>
+          <div class="sufijo"><span class="sufijo-code">4S</span><span class="sufijo-desc">AWD + mayor potencia</span></div>
+          <div class="sufijo"><span class="sufijo-code">GTS</span><span class="sufijo-desc">Gran Turismo Sport — entre S y GT3</span></div>
+          <div class="sufijo"><span class="sufijo-code">GT3</span><span class="sufijo-desc">Enfocado en pista, motor de rev alto</span></div>
+          <div class="sufijo"><span class="sufijo-code">GT3 RS</span><span class="sufijo-desc">Máximo rendimiento en circuito</span></div>
+          <div class="sufijo"><span class="sufijo-code">Turbo</span><span class="sufijo-desc">Motor biturbo AWD de alto rendimiento</span></div>
+          <div class="sufijo"><span class="sufijo-code">Turbo S</span><span class="sufijo-desc">Tope de gama, máxima potencia</span></div>
+          <div class="sufijo"><span class="sufijo-code">Targa</span><span class="sufijo-desc">Techo parcial desmontable tipo targa</span></div>
+          <div class="sufijo"><span class="sufijo-code">Cabriolet</span><span class="sufijo-desc">Descapotable con techo de tela</span></div>
+          <div class="sufijo"><span class="sufijo-code">Spyder</span><span class="sufijo-desc">Roadster ligero de alta performance</span></div>
+          <div class="sufijo"><span class="sufijo-code">R</span><span class="sufijo-desc">Racing — Variante más extrema y ligera</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN: BUSCADOR API -->
+  <section id="buscador" class="section">
+    <div class="section-header">
+      <span class="section-number">05</span>
+      <h2>Buscador Técnico</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="codigos-intro">Consulta los modelos Porsche disponibles en nuestra base de datos.</p>
+
+    <div class="api-search-box">
+      <div class="api-search-row">
+        <div class="api-field">
+          <label>Modelo</label>
+          <input type="text" id="input-model" placeholder="ej. 911, cayenne, taycan" />
+        </div>
+
+        <button class="api-btn" id="btn-buscar" onclick="buscarPorsche()">
+          <span id="btn-text">BUSCAR</span>
+          <span id="btn-loader" style="display:none">⏳</span>
+        </button>
+      </div>
+      <p class="api-key-note">Porsche LA MEJOR MARCA del mundo</p>
+    </div>
+
+    <div id="api-results" class="api-results-wrap" style="display:none">
+      <div id="api-results-grid" class="api-results-grid"></div>
+    </div>
+
+    <div id="api-error" class="api-error" style="display:none">
+      <span id="api-error-msg"></span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">PORSCHE<span>WIKI</span></div>
+    <p class="footer-sub">Hecha por Juan Jose Martinez Hernandez</p>
+    <p class="footer-tagline">"Creado con amor por los entusiastas de Porsche"</p>
+  </footer>
+
+  <!-- SCRIPT NHTSA + WIKIPEDIA IMAGE API -->
+  <script>
+
+    // Nombres exactos de artículos en Wikipedia para cada modelo
+    const WIKI_ARTICLES = {
+      '911':      'Porsche_911',
+      '718':      'Porsche_718',
+      'boxster':  'Porsche_Boxster',
+      'cayman':   'Porsche_Cayman',
+      'cayenne':  'Porsche_Cayenne',
+      'macan':    'Porsche_Macan',
+      'panamera': 'Porsche_Panamera',
+      'taycan':   'Porsche_Taycan',
+    };
+
+    const MOTOR_DATA = {
+      '911':      { motor: 'Boxer 6 cil. Biturbo', cv: '385–650 CV', traccion: 'RWD / AWD', torque: '450–750 Nm', transmision: 'PDK 7 vel.' },
+      '718':      { motor: 'Boxer 4 cil. Turbo',   cv: '300–420 CV', traccion: 'RWD',        torque: '380–520 Nm', transmision: 'PDK 7 vel.' },
+      'boxster':  { motor: 'Boxer 4/6 cil.',        cv: '255–420 CV', traccion: 'RWD',        torque: '310–420 Nm', transmision: 'PDK 7 vel.' },
+      'cayman':   { motor: 'Boxer 4/6 cil.',        cv: '300–420 CV', traccion: 'RWD',        torque: '380–420 Nm', transmision: 'PDK 7 vel.' },
+      'cayenne':  { motor: 'V6 / V8 Turbo',         cv: '340–680 CV', traccion: 'AWD',        torque: '450–900 Nm', transmision: 'Tiptronic 8 vel.' },
+      'macan':    { motor: 'V6 Turbo / Eléctrico',  cv: '252–440 CV', traccion: 'AWD',        torque: '354–600 Nm', transmision: 'PDK 7 vel.' },
+      'panamera': { motor: 'V6 / V8 Biturbo',       cv: '330–700 CV', traccion: 'AWD',        torque: '450–870 Nm', transmision: 'PDK 8 vel.' },
+      'taycan':   { motor: 'Eléctrico Dual Motor',  cv: '476–761 CV', traccion: 'AWD',        torque: '650–1050 Nm', transmision: 'Automática 2 vel.' },
+    };
+
+    function getWikiArticle(modelName) {
+      const key = modelName.toLowerCase();
+      for (const k in WIKI_ARTICLES) {
+        if (key.includes(k)) return WIKI_ARTICLES[k];
+      }
+      return 'Porsche_911';
+    }
+
+    function getMotorData(modelName) {
+      const key = modelName.toLowerCase();
+      for (const k in MOTOR_DATA) {
+        if (key.includes(k)) return MOTOR_DATA[k];
+      }
+      return { motor: '—', cv: '—', traccion: '—', torque: '—', transmision: '—' };
+    }
+
+    async function getWikiImage(article) {
+      try {
+        const url = `https://en.wikipedia.org/w/api.php?action=query&titles=${article}&prop=pageimages&format=json&pithumbsize=800&origin=*`;
+        const res  = await fetch(url);
+        const data = await res.json();
+        const pages = data.query.pages;
+        const page  = Object.values(pages)[0];
+        return page?.thumbnail?.source || null;
+      } catch(e) {
+        return null;
+      }
+    }
+
+    async function buscarPorsche() {
+      const modelInput = document.getElementById('input-model').value.trim();
+      const yearInput  = '2023';
+      const year       = yearInput || '2020';
+
+      const resultsWrap = document.getElementById('api-results');
+      const resultsGrid = document.getElementById('api-results-grid');
+      const errorBox    = document.getElementById('api-error');
+      const errorMsg    = document.getElementById('api-error-msg');
+      const btnText     = document.getElementById('btn-text');
+      const btnLoader   = document.getElementById('btn-loader');
+
+      resultsWrap.style.display = 'none';
+      errorBox.style.display    = 'none';
+      resultsGrid.innerHTML     = '';
+
+      if (!modelInput) {
+        errorMsg.textContent = '⚠️ Escribe un modelo para buscar (ej. 911, cayenne, taycan)';
+        errorBox.style.display = 'block';
+        return;
+      }
+
+      btnText.style.display   = 'none';
+      btnLoader.style.display = 'inline';
+
+      try {
+        // NHTSA - modelos
+        const makeRes   = await fetch(`https://vpic.nhtsa.dot.gov/api/vehicles/GetModelsForMakeYear/make/Porsche/modelyear/${year}?format=json`);
+        const makeData  = await makeRes.json();
+        const todos     = makeData.Results || [];
+        const filtrados = todos.filter(m => m.Model_Name.toLowerCase().includes(modelInput.toLowerCase()));
+
+        if (filtrados.length === 0) {
+          errorMsg.textContent = `⚠️ No se encontraron resultados para "${modelInput}". Intenta: 911, Cayenne, Macan, Taycan, Boxster, Panamera, 718`;
+          errorBox.style.display = 'block';
+          return;
+        }
+
+        for (const car of filtrados.slice(0, 4)) {
+          const motorInfo  = getMotorData(car.Model_Name);
+          const wikiArticle = getWikiArticle(car.Model_Name);
+
+          // Wikipedia Image API
+          const imgUrl = await getWikiImage(wikiArticle);
+
+          const card = document.createElement('div');
+          card.className = 'api-car-card';
+          card.innerHTML = `
+            <div class="api-car-img-wrap">
+              ${imgUrl ? `<img src="${imgUrl}" alt="Porsche ${car.Model_Name}" onerror="this.parentElement.style.display='none'"/>` : ''}
+              <div class="api-car-img-overlay"></div>
+              <div class="api-car-img-title">${car.Make_Name.toUpperCase()} ${car.Model_Name.toUpperCase()}</div>
+            </div>
+            <div class="api-car-header">
+              <h3>${car.Make_Name.toUpperCase()} ${car.Model_Name.toUpperCase()}</h3>
+              <span class="api-car-year">${year}</span>
+            </div>
+            <div class="api-car-specs">
+              <div class="api-spec"><span class="api-spec-label">Motor</span><span class="api-spec-val">${motorInfo.motor}</span></div>
+              <div class="api-spec"><span class="api-spec-label">Potencia</span><span class="api-spec-val">${motorInfo.cv}</span></div>
+              <div class="api-spec"><span class="api-spec-label">Torque</span><span class="api-spec-val">${motorInfo.torque}</span></div>
+              <div class="api-spec"><span class="api-spec-label">Tracción</span><span class="api-spec-val">${motorInfo.traccion}</span></div>
+              <div class="api-spec api-spec-full"><span class="api-spec-label">Transmisión</span><span class="api-spec-val">${motorInfo.transmision}</span></div>
+            </div>
+          `;
+          resultsGrid.appendChild(card);
+        }
+
+        resultsWrap.style.display = 'block';
+
+      } catch (err) {
+        errorMsg.textContent = `❌ Error al conectar con la API: ${err.message}`;
+        errorBox.style.display = 'block';
+      } finally {
+        btnText.style.display   = 'inline';
+        btnLoader.style.display = 'none';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      ['input-model','input-year'].forEach(id => {
+        document.getElementById(id).addEventListener('keydown', e => {
+          if (e.key === 'Enter') buscarPorsche();
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

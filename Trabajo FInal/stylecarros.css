@@ -1,0 +1,55 @@
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 2px solid #1f6feb;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #eaf2ff, #ffffff);
+}
+
+form .form-group {
+    margin-bottom: 18px;
+}
+
+form label {
+    font-weight: bold;
+    color: #0b3d91;
+    display: block;
+    margin-bottom: 6px;
+}
+
+form input[type="text"],
+form input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1.5px solid #7aa7ff;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #f5f9ff;
+    transition: all 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="file"]:focus {
+    border-color: #1f6feb;
+    outline: none;
+    background-color: #ffffff;
+    box-shadow: 0 0 6px rgba(31, 111, 235, 0.5);
+}
+
+form button {
+    background: linear-gradient(90deg, #1f6feb, #4a90ff);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: linear-gradient(90deg, #155ac4, #2f7bff);
+    transform: scale(1.03);
+}

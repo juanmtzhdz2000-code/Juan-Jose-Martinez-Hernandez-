@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.cdnfonts.com/css/black-hoops" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/neon-club-music" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css">
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+    <title>Juan Jose Martinez Hernandez</title>
+
+<style>
+
+:root{
+    --color-de-fondo:#DF087E;
+    --color-de-letras:#ffffff;
+    --color-de-barra:#A31E21;
+    --color-extra:#0A0A0A;
+}
+
+body{
+    background-color:#000000;
+    background-color:#f9d002cb;
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+/* FONDO */
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+
+    background:url('gambit.jpg') center/cover no-repeat;
+
+    opacity:0.3;
+}
+
+/* NAVBAR */
+
+.navbar{
+    margin-bottom:0;
+    border-radius:0;
+    background-color:#000000;
+    border:none;
+    padding:10px 0;
+}
+
+.navbar .navbar-brand{
+    color:#f9d002cb !important;
+    font-family:'Black Hoops', sans-serif;
+    font-size:24px;
+}
+
+.navbar .nav > li > a{
+    color:goldenrod !important;
+    font-weight:bold;
+}
+
+.navbar .nav > li > a:hover{
+    background-color:#f6a700 !important;
+    color:black !important;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu{
+    background-color:#111111;
+}
+
+.dropdown-menu a{
+    color:#f6a700 !important;
+    padding:10px;
+    display:block;
+}
+
+.dropdown-menu a:hover{
+    background-color:#f6a700 !important;
+    color:black !important;
+}
+
+/* CONTENEDOR */
+
+.container-form{
+    width:90%;
+    max-width:700px;
+    margin:40px auto;
+    background:rgba(0,0,0,0.7);
+    padding:30px;
+    border-radius:10px;
+}
+
+/* TITULOS */
+
+h1{
+    font-family:'NEON CLUB MUSIC', sans-serif;
+    color:#f6a700;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* FORM */
+
+form{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    color:#f6a700;
+    text-align:center;
+    font-weight:bold;
+}
+
+input[type="text"],
+input[type="date"],
+textarea{
+    width:80%;
+    padding:10px;
+    margin-bottom:15px;
+    border:2px solid #f6a700;
+    border-radius:5px;
+    background-color:#1f1f1f;
+    color:yellow;
+    text-align:center;
+}
+
+textarea{
+    min-height:100px;
+    resize:vertical;
+}
+
+input[type="submit"]{
+    background-color:#f6a700;
+    color:#000;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+    width:50%;
+    font-weight:bold;
+}
+
+input[type="submit"]:hover{
+    background:#ffd000;
+    transition:0.3s;
+}
+
+#mensaje{
+    margin-top:15px;
+    padding:10px;
+    border-radius:5px;
+    color:white;
+    text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-light" style="background-color: #000000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" style="color: #f9d002cb; font-family: 'Black Hoops', sans-serif;">Juan Jose Martinez Hernandez</a>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 1
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="mostrar.html">Mostrar.html</a><br>
+                            <a class="dropdown-item" href="meterdatos.html">Meterdatos.html</a><br>
+                            <a class="dropdown-item" href="procesarformulario.html">Procesarformulario.html</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 2
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="relaciones01.html">Personajes</a><br>
+                            <a class="dropdown-item" href="relaciones02.html">Cine</a><br>
+                            <a class="dropdown-item" href="capturadatosrelacionados.html">Capturardatosrelacionales</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 3
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="pokedex.html">Pokedex</a><br>
+                            <a class="dropdown-item" href="peliculas.html">Peliculas</a><br>
+                            <a class="dropdown-item" href="carros.html">Wiki de Porsche</a><br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- CONTENIDO -->
+
+<div class="container-form">
+
+<h1>
+Agregar Personaje de Marvel
+</h1>
+
+<form id="formulario">
+
+<label for="nombre">
+Nombre:
+</label>
+
+<input
+type="text"
+id="nombre"
+required>
+
+<label for="alias">
+Alias:
+</label>
+
+<input
+type="text"
+id="alias"
+required>
+
+<label for="fecha_creacion">
+Fecha de Creación:
+</label>
+
+<input
+type="date"
+id="fecha_creacion"
+required>
+
+<label for="descripcion">
+Descripción:
+</label>
+
+<textarea
+id="descripcion"
+required></textarea>
+
+<label for="comics">
+Comics (separados por comas):
+</label>
+
+<input
+type="text"
+id="comics"
+placeholder="Ejemplo: Spiderman, Ironman"
+required>
+
+<label for="superpoderes">
+Superpoderes (separados por comas):
+</label>
+
+<input
+type="text"
+id="superpoderes"
+placeholder="Ejemplo: Fuerza, Velocidad"
+required>
+
+<input
+type="submit"
+value="Guardar Personaje">
+
+</form>
+
+<div id="mensaje"></div>
+
+</div>
+
+<script>
+
+/* JSON */
+
+let personajes = [];
+
+/* FORMULARIO */
+
+document.getElementById("formulario")
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+/* CAPTURAR DATOS */
+
+const personaje = {
+
+nombre:
+document.getElementById("nombre").value,
+
+alias:
+document.getElementById("alias").value,
+
+fecha_creacion:
+document.getElementById("fecha_creacion").value,
+
+descripcion:
+document.getElementById("descripcion").value,
+
+comics:
+document.getElementById("comics").value,
+
+superpoderes:
+document.getElementById("superpoderes").value
+
+};
+
+/* GUARDAR EN JSON */
+
+personajes.push(personaje);
+
+/* MOSTRAR JSON EN CONSOLA */
+
+console.log(
+JSON.stringify(personajes, null, 2)
+);
+
+/* MENSAJE */
+
+document.getElementById("mensaje").innerHTML =
+"Personaje guardado correctamente 😎";
+
+/* LIMPIAR FORM */
+
+document.getElementById("formulario").reset();
+
+});
+
+</script>
+
+</body>
+</html>

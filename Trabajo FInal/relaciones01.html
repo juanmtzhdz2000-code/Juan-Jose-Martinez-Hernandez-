@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.cdnfonts.com/css/black-hoops" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/neon-club-music" rel="stylesheet">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+
+    <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap-theme.min.css">
+
+    <script
+    src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+    <title>Juan Jose Martinez Hernandez</title>
+
+<style>
+
+:root{
+    --color-de-fondo:goldenrod;
+    --color-de-letras:#09317b;
+    --color-de-barra:#2d81e1;
+    --color-extra:#0A0A0A;
+}
+
+body{
+    background-color:#000000;
+    background-color:gray;
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+/* FONDO */
+
+body::before{
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+
+    background-image:url('.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    opacity:0.25;
+}
+
+/* TITULOS */
+
+h1{
+    font-family:'NEON CLUB MUSIC', sans-serif;
+    color:var(--color-extra);       
+    text-align:center;
+    margin-top:30px;
+}
+
+h2{
+    text-align:center;
+    color:#000000;
+}
+
+/* TABLA */
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:goldenrod;
+}
+
+th{
+    background:#000000;
+    color:white;
+    padding:12px;
+    text-align:left;
+}
+
+td{
+    padding:10px;
+    text-align:left;
+    border-bottom:1px solid var(--color-de-barra);
+}
+
+tr:nth-child(even){
+    background:#f9d002cb;
+}
+
+tr:hover{
+    background:#f9d002cb;
+    transition:0.3s;
+}
+
+/* NAVBAR */
+
+.navbar{
+    margin-bottom:0;
+    border-radius:0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-light" style="background-color: #000000;">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" style="color: #f9d002cb; font-family: 'Black Hoops', sans-serif;">Juan Jose Martinez Hernandez</a>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="nav navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 1
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="mostrar.html">Mostrar.html</a><br>
+                            <a class="dropdown-item" href="meterdatos.html">Meterdatos.html</a><br>
+                            <a class="dropdown-item" href="procesarformulario.html">Procesarformulario.html</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 2
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="relaciones01.html">Personajes</a><br>
+                            <a class="dropdown-item" href="relaciones02.html">Cine</a><br>
+                            <a class="dropdown-item" href="capturadatosrelacionados.html">Capturardatosrelacionales</a><br>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Unidad 3
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="pokedex.html">Pokedex</a><br>
+                            <a class="dropdown-item" href="peliculas.html">Peliculas</a><br>
+                            <a class="dropdown-item" href="carros.html">Wiki de Porsche</a><br>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<h1>
+Personajes de Marvel
+</h1>
+
+<h2>
+Personajes
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Nombre</th>
+<th>Alias</th>
+<th>Fecha de Creacion</th>
+<th>Descripcion</th>
+<th>Titulo del Comic</th>
+<th>Nombre del Superpoder</th>
+
+</tr>
+
+</thead>
+
+<tbody id="tabla-personajes">
+
+</tbody>
+
+</table>
+
+<script>
+
+/* JSON */
+
+const personajes = [
+
+{
+    personajeID:1,
+    nombre:"Peter Parker",
+    alias:"Spider-Man",
+    fechacreacion:"1962",
+    descripcion:"Heroe con habilidades aracnidas",
+    titulo:"Amazing Fantasy #15",
+    nombre_superpoder:"Trepar muros"
+},
+
+{
+    personajeID:2,
+    nombre:"Tony Stark",
+    alias:"Iron Man",
+    fechacreacion:"1963",
+    descripcion:"Genio multimillonario con armadura",
+    titulo:"Tales of Suspense #39",
+    nombre_superpoder:"Armadura tecnologica"
+},
+
+{
+    personajeID:3,
+    nombre:"Steve Rogers",
+    alias:"Captain America",
+    fechacreacion:"1941",
+    descripcion:"Super soldado americano",
+    titulo:"Captain America Comics #1",
+    nombre_superpoder:"Fuerza aumentada"
+},
+
+{
+    personajeID:4,
+    nombre:"Bruce Banner",
+    alias:"Hulk",
+    fechacreacion:"1962",
+    descripcion:"Cientifico que se transforma",
+    titulo:"The Incredible Hulk #1",
+    nombre_superpoder:"Super fuerza"
+},
+
+{
+    personajeID:5,
+    nombre:"Thor Odinson",
+    alias:"Thor",
+    fechacreacion:"1962",
+    descripcion:"Dios del trueno",
+    titulo:"Journey into Mystery #83",
+    nombre_superpoder:"Control del trueno"
+},
+
+{
+    personajeID:6,
+    nombre:"Natasha Romanoff",
+    alias:"Black Widow",
+    fechacreacion:"1964",
+    descripcion:"Espia profesional",
+    titulo:"Tales of Suspense #52",
+    nombre_superpoder:"Combate experto"
+},
+
+{
+    personajeID:7,
+    nombre:"Wanda Maximoff",
+    alias:"Scarlet Witch",
+    fechacreacion:"1964",
+    descripcion:"Manipula la realidad",
+    titulo:"X-Men #4",
+    nombre_superpoder:"Magia del caos"
+},
+
+{
+    personajeID:8,
+    nombre:"Scott Lang",
+    alias:"Ant-Man",
+    fechacreacion:"1979",
+    descripcion:"Heroe que cambia de tamaño",
+    titulo:"Avengers #181",
+    nombre_superpoder:"Reducirse"
+},
+
+{
+    personajeID:9,
+    nombre:"Stephen Strange",
+    alias:"Doctor Strange",
+    fechacreacion:"1963",
+    descripcion:"Hechicero supremo",
+    titulo:"Strange Tales #110",
+    nombre_superpoder:"Magia"
+},
+
+{
+    personajeID:10,
+    nombre:"TChalla",
+    alias:"Black Panther",
+    fechacreacion:"1966",
+    descripcion:"Rey de Wakanda",
+    titulo:"Fantastic Four #52",
+    nombre_superpoder:"Sentidos mejorados"
+}
+
+];
+
+/* MOSTRAR TABLA */
+
+const tabla =
+document.getElementById("tabla-personajes");
+
+personajes.forEach(personaje => {
+
+tabla.innerHTML += `
+
+<tr>
+
+<td>${personaje.personajeID}</td>
+
+<td>${personaje.nombre}</td>
+
+<td>${personaje.alias}</td>
+
+<td>${personaje.fechacreacion}</td>
+
+<td>${personaje.descripcion}</td>
+
+<td>${personaje.titulo}</td>
+
+<td>${personaje.nombre_superpoder}</td>
+
+</tr>
+
+`;
+
+});
+
+</script>
+
+</body>
+</html>
